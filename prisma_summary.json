@@ -1,0 +1,10 @@
+{
+  "initial_records": 730,
+  "duplicates_removed": 92,
+  "records_after_dedup": 638,
+  "records_screened": 638,
+  "records_excluded_screening": 231,
+  "full_text_assessed": 407,
+  "full_text_excluded": 39,
+  "final_included": 368
+}
